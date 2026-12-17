@@ -9,4 +9,4 @@
   7 lignes ignorées (pcode inconnu), par exemple : ['MG32-XXX', 'MG52-XXX', 'MDG-XXX']
 Cascade prévision non appliquée : la prévision ne couvre pas le jour qui suit les dernières observations.
 Prévision saisonnière appliquée (144 zones fournies).
-Indicateurs écrits : données de pluie jusqu'au 2026-04-30 ; exposés au niveau national : 3,325,839 ; cibles : 519,460
+Indicateurs écrits : données de pluie jusqu'au 2026-11-30 ; exposés au niveau national : 1,718,182 ; cibles : 100,441
